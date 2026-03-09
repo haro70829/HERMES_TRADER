@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.json
+data/wallet_v2.json
+.DS_Store
+*.log
